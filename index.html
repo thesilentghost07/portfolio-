@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIBHAV MAURYA // CREATIVE DEV &amp; SYSTEMS PORTFOLIO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle CRT Scanline Layer -->
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- Cinematic ASCII + Editorial Preloader -->
+  <div id="boot-screen" class="boot-screen" role="dialog" aria-label="System boot sequence">
+    <div class="boot-curtain" aria-hidden="true"></div>
+    <div class="boot-box">
+      <div class="boot-header">
+        <span><span class="blink">●</span> SYSTEM_BOOT // KERNEL v3.2</span>
+        <button id="skip-boot" class="btn-ghost" type="button">[SKIP &rarr;]</button>
+      </div>
+      <div class="boot-stage">
+        <pre id="boot-ascii-art" class="boot-ascii-art" aria-hidden="true"></pre>
+        <div class="boot-pct-wrap">
+          <span id="boot-spinner" class="green">⠋</span>
+          <span id="boot-pct" class="boot-pct white">000</span><span class="boot-pct-sign">%</span>
+        </div>
+      </div>
+      <div id="boot-log" class="boot-log"></div>
+      <div class="boot-bar-wrap">
+        <div id="boot-bar" class="boot-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Editorial Portfolio Shell -->
+  <div id="app-shell" class="app-shell is-loading">
+    <!-- Top Hairline Navigation Bar -->
+    <header class="top-bar" data-stagger style="--stagger-i: 0;">
+      <nav class="nav-group">
+        <a href="#index" class="nav-link active" data-scramble data-view="home">INDEX</a>
+        <span class="nav-arrow">&rarr;</span>
+        <a href="#works" class="nav-link" data-scramble data-view="works">WORKS</a>
+        <a href="#services" class="nav-link" data-scramble data-view="services">SERVICES</a>
+        <a href="#about" class="nav-link" data-scramble data-view="about">ABOUT &darr;</a>
+        <a href="#contact" class="nav-link" data-scramble data-view="contact">CONTACT</a>
+      </nav>
+      <div class="brand-cell">
+        <span class="brand-name" data-scramble>VIBHAV MAURYA<span class="white">[A]</span></span>
+      </div>
+    </header>
+
+    <!-- Secondary Status Strip -->
+    <div class="sub-bar" data-stagger style="--stagger-i: 1;">
+      <div class="sub-left">
+        <span>HANDLE: <strong class="white">SILENT.MONARCH</strong></span>
+        <span class="sep">//</span>
+        <span>B.TECH CS &amp; AI &mdash; NST, RISHIHOOD UNIV</span>
+      </div>
+      <div class="sub-right">
+        <button id="btn-replay-boot" class="chip-btn" type="button">[REPLAY BOOT]</button>
+        <button id="btn-glitch" class="chip-btn" type="button">[TRIGGER GLITCH]</button>
+        <button id="btn-wave" class="chip-btn" type="button">[WAVE: ON]</button>
+        <span class="status-pill"><span id="ascii-spinner" class="green">⠋</span> V3.2 / LIVE: <strong class="green">ACTIVE</strong></span>
+      </div>
+    </div>
+
+    <!-- Main 3-Column Swiss Hairline Grid -->
+    <main class="main-grid">
+      <!-- LEFT COLUMN: Services, Editorial Bio & Core Stack -->
+      <aside class="col-left">
+        <section id="services" class="grid-block" data-stagger style="--stagger-i: 2;">
+          <div class="block-label">SERVICES</div>
+          <ul class="editorial-list">
+            <li data-service="web">
+              <span class="idx">01/</span>
+              <span class="label">FULL-STACK WEB DEV</span>
+            </li>
+            <li data-service="dsa">
+              <span class="idx">02/</span>
+              <span class="label">ALGORITHMS &amp; DSA</span>
+            </li>
+            <li data-service="ai">
+              <span class="idx">03/</span>
+              <span class="label">AI &amp; SYSTEMS TOOLING</span>
+            </li>
+            <li data-service="ui">
+              <span class="idx">04/</span>
+              <span class="label">CREATIVE UI &amp; MOTION</span>
+            </li>
+          </ul>
+        </section>
+
+        <section id="about" class="grid-block" data-stagger style="--stagger-i: 3;">
+          <div class="block-label">ABOUT // BUILDER</div>
+          <p class="editorial-copy">
+            I design and engineer fast, interactive software and web interfaces that feel alive. Focused on low-level efficiency, algorithmic precision, and stark minimalist aesthetics.
+          </p>
+          <div class="mini-stats">
+            <div class="stat-item">
+              <span class="stat-num white">1059</span>
+              <span class="stat-cap">// CF PEAK (PUPIL)</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num green">C++20</span>
+              <span class="stat-cap">// PRIMARY ENGINE</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid-block tech-block" data-stagger style="--stagger-i: 4;">
+          <div class="block-label">CORE TECH</div>
+          <div class="tech-line">
+            C++20 <span class="white">/</span> PYTHON <span class="white">/</span> JS <span class="white">/</span> REACT <span class="white">/</span> NODE <span class="white">/</span> MONGODB <span class="white">/</span> GCC 16
+          </div>
+        </section>
+      </aside>
+
+      <!-- CENTER COLUMN: Live Kinetic ASCII Canvas -->
+      <section class="col-center" id="index" data-stagger style="--stagger-i: 2;">
+        <div class="canvas-hud-top">
+          <span>STATUS: ANIMATING <span id="anim-blocks" class="green">[■■■■■■□□□□]</span> <span id="ascii-eq" class="white-dim">▁▃▅▇▅▃</span></span>
+          <span id="cursor-coords" class="white-dim">X:000 Y:000 // CLICK TO PULSE</span>
+        </div>
+
+        <canvas id="ascii-canvas"></canvas>
+
+        <!-- Dynamic Inspector Drawer (Updates when clicking a project or nav tab) -->
+        <div id="inspector-drawer" class="inspector-drawer hidden">
+          <div class="drawer-header">
+            <span id="drawer-tag" class="green">[PROJECT_INSPECTOR]</span>
+            <button id="close-drawer" class="btn-ghost" type="button">[CLOSE &times;]</button>
+          </div>
+          <h2 id="drawer-title" class="white">01_LLM_PIPELINE_EXPLORER</h2>
+          <pre id="drawer-ascii" class="drawer-ascii" aria-hidden="true"></pre>
+          <p id="drawer-desc" class="drawer-desc"></p>
+          <div id="drawer-meta" class="drawer-meta"></div>
+        </div>
+
+        <div class="canvas-hud-bottom">
+          <div class="mode-switcher" role="group" aria-label="ASCII sculpture mode">
+            <button class="mode-btn active" data-mode="bust" type="button">[01:BUST]</button>
+            <button class="mode-btn" data-mode="torus" type="button">[02:TORUS]</button>
+            <button class="mode-btn" data-mode="crown" type="button">[03:CROWN]</button>
+            <button class="mode-btn" data-mode="helix" type="button">[04:HELIX]</button>
+            <button class="mode-btn" data-mode="wave" type="button">[05:TERRAIN]</button>
+          </div>
+          <span>PARALLAX: <span class="white">ENABLED</span></span>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: Recent Work Index, Metrics, Metadata & CLI Terminal -->
+      <aside class="col-right">
+        <section id="works" class="grid-block" data-stagger style="--stagger-i: 3;">
+          <div class="block-header-row">
+            <span class="block-label">RECENT_WORK_INDEX</span>
+            <span class="white-dim">[CLICK TO INSPECT]</span>
+          </div>
+
+          <div class="project-list">
+            <article class="project-row active" data-project="llm">
+              <div class="proj-title">01_LLM_PIPELINE_EXPLORER</div>
+              <div class="proj-tag">[TAG: VANILLA JS / 3D PCA]</div>
+            </article>
+
+            <article class="project-row" data-project="vuln">
+              <div class="proj-title">02_VULN_REACHABILITY_SCANNER</div>
+              <div class="proj-tag">[TAG: PYTHON / AST SECURITY]</div>
+            </article>
+
+            <article class="project-row" data-project="mesh">
+              <div class="proj-title">03_HYBRID_P2P_MESSENGER</div>
+              <div class="proj-tag">[TAG: C++ / OFFLINE-ONLINE]</div>
+            </article>
+
+            <article class="project-row" data-project="google98">
+              <div class="proj-title">04_MINI_GOOGLE_1998</div>
+              <div class="proj-tag">[TAG: HTML / CSS / RETRO SEARCH]</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="grid-block" data-stagger style="--stagger-i: 4;">
+          <div class="block-label">SYSTEM_METRICS</div>
+          <div class="metric-row">
+            <div class="metric-top">
+              <span>LOAD_ASSETS</span>
+              <span class="white">(94%)</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 94%;"></div>
+            </div>
+          </div>
+
+          <div class="metric-row">
+            <div class="metric-top">
+              <span>RENDER_ENGINE</span>
+              <span class="white">(ONLINE)</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 100%;"></div>
+            </div>
+          </div>
+
+          <div class="metric-row">
+            <div class="metric-top">
+              <span>GSOC_2027_PREP</span>
+              <span class="white">[ACTIVE]</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 78%;"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Metadata & Procedural Matrix QR Glyph -->
+        <section class="grid-block metadata-block" data-stagger style="--stagger-i: 5;">
+          <div class="meta-text">
+            <div>FILE: <span class="white">PORTFOLIO_V3.2</span></div>
+            <div>STATUS: <span class="green">LIVE_BUILD</span></div>
+            <div>TIME: <span id="live-clock" class="white">00:00:00 IST</span></div>
+            <div class="contact-quick" id="contact">
+              <button id="copy-handle" class="chip-btn">[COPY HANDLE: silent.monarch]</button>
+            </div>
+          </div>
+          <canvas id="qr-glyph" width="64" height="64" title="Matrix Signature"></canvas>
+        </section>
+
+        <!-- Interactive Command Line Terminal -->
+        <div class="terminal-box">
+          <div id="terminal-output" class="terminal-output">
+            Type <span class="white">'help'</span> for commands.
+          </div>
+          <form id="terminal-form" class="terminal-form" autocomplete="off">
+            <label for="terminal-input" class="prompt">silent.monarch@usercyber:~$</label>
+            <input
+              id="terminal-input"
+              type="text"
+              placeholder="[READY]"
+              spellcheck="false"
+              aria-label="Terminal command input"
+            />
+          </form>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
